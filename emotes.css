@@ -2645,7 +2645,7 @@
     top: 8px;
 }
 .emote.TRIAD {
-    background-image: url("5fc0682f0c354.png");
+    background-image: url("61a9317791bec.png");
     height: 35px;
     width: 4200px;
 }
@@ -3120,15 +3120,6 @@
 .msg-chat .emote.ShrimpleAs {
     margin-top: -32px;
     top: 8px;
-}
-.emote.TRIAD_DAVID {
-    background-image: url("61a9317791bec.png");
-    height: 35px;
-    width: 4200px;
-}
-.msg-chat .emote.TRIAD_DAVID {
-    margin-top: -35px;
-    top: 8.75px;
 }
 .emote.triHarder {
     background-image: url("5de411ea52bfd.png");
@@ -8966,20 +8957,3 @@ color:#ffaccc !important;
 }
 
 
-@keyframes TRIAD_DAVID-anim {
-  100% { background-position: -4200px; }
-}
-@keyframes TRIAD_DAVID-hover {
-  100% { background-position: -4200px; }
-}
-.emote.TRIAD_DAVID {
-  transform: translate(0, 3px);
-  margin-left: -4px; 
-  margin-right: -4px;
-  height: 35px;
-  width: 35px;
-  animation: TRIAD_DAVID-anim 4s steps(120) 1 -.65s;
-}
-.emote.TRIAD_DAVID:hover {
-  animation: TRIAD_DAVID-hover 4s steps(120) infinite;
-}

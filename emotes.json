@@ -4705,14 +4705,14 @@
   },
   {
     "prefix": "TRIAD",
-    "creator": "Igor",
-    "theme": 1,
+    "creator": "",
+    "theme": 2,
     "minimumSubTier": 0,
     "patreonOnly": false,
     "image": [
       {
-        "url": "https://r2cdn.destiny.gg/emotes/5fc0682f0c354.png",
-        "name": "5fc0682f0c354.png",
+        "url": "https://r2cdn.destiny.gg/emotes/61a9317791bec.png",
+        "name": "61a9317791bec.png",
         "mime": "image/png",
         "height": 35,
         "width": 4200
@@ -5548,22 +5548,6 @@
         "mime": "image/png",
         "height": 32,
         "width": 51
-      }
-    ]
-  },
-  {
-    "prefix": "TRIAD_DAVID",
-    "creator": "",
-    "theme": 2,
-    "minimumSubTier": 0,
-    "patreonOnly": false,
-    "image": [
-      {
-        "url": "https://r2cdn.destiny.gg/emotes/61a9317791bec.png",
-        "name": "61a9317791bec.png",
-        "mime": "image/png",
-        "height": 35,
-        "width": 4200
       }
     ]
   },
