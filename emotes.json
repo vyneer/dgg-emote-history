@@ -3650,16 +3650,16 @@
   {
     "prefix": "PepeSteer",
     "creator": "",
-    "theme": 1,
+    "theme": 2,
     "minimumSubTier": 0,
     "patreonOnly": false,
     "image": [
       {
-        "url": "https://r2cdn.destiny.gg/emotes/5fc5c2f5071e9.png",
-        "name": "5fc5c2f5071e9.png",
+        "url": "https://r2cdn.destiny.gg/emotes/674c0c7a6c1bf.png",
+        "name": "674c0c7a6c1bf.png",
         "mime": "image/png",
-        "height": 30,
-        "width": 792
+        "height": 35,
+        "width": 35
       }
     ]
   },
@@ -4161,14 +4161,14 @@
   },
   {
     "prefix": "SideEye",
-    "creator": "",
-    "theme": 1,
+    "creator": "eerie",
+    "theme": 2,
     "minimumSubTier": 0,
     "patreonOnly": false,
     "image": [
       {
-        "url": "https://r2cdn.destiny.gg/emotes/6914a602375a9.png",
-        "name": "6914a602375a9.png",
+        "url": "https://r2cdn.destiny.gg/emotes/6b14544b3c3c8.png",
+        "name": "6b14544b3c3c8.png",
         "mime": "image/png",
         "height": 32,
         "width": 64
@@ -5516,22 +5516,6 @@
         "mime": "image/png",
         "height": 32,
         "width": 32
-      }
-    ]
-  },
-  {
-    "prefix": "pepeSteer",
-    "creator": "",
-    "theme": 2,
-    "minimumSubTier": 0,
-    "patreonOnly": false,
-    "image": [
-      {
-        "url": "https://r2cdn.destiny.gg/emotes/674c0c7a6c1bf.png",
-        "name": "674c0c7a6c1bf.png",
-        "mime": "image/png",
-        "height": 35,
-        "width": 35
       }
     ]
   },

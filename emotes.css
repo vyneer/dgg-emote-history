@@ -2051,13 +2051,13 @@
     top: 8px;
 }
 .emote.PepeSteer {
-    background-image: url("5fc5c2f5071e9.png");
-    height: 30px;
-    width: 792px;
+    background-image: url("674c0c7a6c1bf.png");
+    height: 35px;
+    width: 35px;
 }
 .msg-chat .emote.PepeSteer {
-    margin-top: -30px;
-    top: 7.5px;
+    margin-top: -35px;
+    top: 8.75px;
 }
 .emote.pepeW {
     background-image: url("674bf5af82e35.png");
@@ -2339,7 +2339,7 @@
     top: 8px;
 }
 .emote.SideEye {
-    background-image: url("6914a602375a9.png");
+    background-image: url("6b14544b3c3c8.png");
     height: 32px;
     width: 64px;
 }
@@ -3102,15 +3102,6 @@
 .msg-chat .emote.PepegaCredit {
     margin-top: -32px;
     top: 8px;
-}
-.emote.pepeSteer {
-    background-image: url("674c0c7a6c1bf.png");
-    height: 35px;
-    width: 35px;
-}
-.msg-chat .emote.pepeSteer {
-    margin-top: -35px;
-    top: 8.75px;
 }
 .emote.ShrimpleAs {
     background-image: url("6b0e57c4c8444.png");
@@ -7219,22 +7210,6 @@ animation: pepeJAM-anim2 333.3ms -66.6ms linear 31;
 }
 .emote.PepeLaugh:hover {
     animation: PepeLaugh-hover 200ms infinite;
-}
-@keyframes PepeSteer-anim {
-  100% { background-position: -792px; }
-}
-
-@keyframes PepeSteer-hover {
-  100% { background-position: -792px; }
-}
-
-.emote.PepeSteer {
-  width: 33px;
-  animation: PepeSteer-anim .96s steps(24) 7;
-}
-
-.emote.PepeSteer:hover {
-  animation: PepeSteer-hover .96s steps(24) infinite;
 }
 
 
