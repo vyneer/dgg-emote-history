@@ -3431,11 +3431,11 @@
     "patreonOnly": false,
     "image": [
       {
-        "url": "https://r2cdn.destiny.gg/emotes/674c0cfb11003.png",
-        "name": "674c0cfb11003.png",
+        "url": "https://r2cdn.destiny.gg/emotes/5fc949918d597.png",
+        "name": "5fc949918d597.png",
         "mime": "image/png",
-        "height": 32,
-        "width": 32
+        "height": 28,
+        "width": 588
       }
     ]
   },
@@ -3681,14 +3681,14 @@
   },
   {
     "prefix": "pepoComfy",
-    "creator": "",
-    "theme": 1,
+    "creator": "eerie",
+    "theme": 2,
     "minimumSubTier": 0,
     "patreonOnly": false,
     "image": [
       {
-        "url": "https://r2cdn.destiny.gg/emotes/5fad9970a3544.png",
-        "name": "5fad9970a3544.png",
+        "url": "https://r2cdn.destiny.gg/emotes/6b13a503b24f4.png",
+        "name": "6b13a503b24f4.png",
         "mime": "image/png",
         "height": 30,
         "width": 32
@@ -4162,16 +4162,16 @@
   {
     "prefix": "SideEye",
     "creator": "",
-    "theme": 2,
+    "theme": 1,
     "minimumSubTier": 0,
     "patreonOnly": false,
     "image": [
       {
-        "url": "https://r2cdn.destiny.gg/emotes/692db4453353e.png",
-        "name": "692db4453353e.png",
+        "url": "https://r2cdn.destiny.gg/emotes/6914a602375a9.png",
+        "name": "6914a602375a9.png",
         "mime": "image/png",
         "height": 32,
-        "width": 32
+        "width": 64
       }
     ]
   },
@@ -4529,14 +4529,14 @@
   },
   {
     "prefix": "TeaTime",
-    "creator": "Igor",
-    "theme": 1,
+    "creator": "",
+    "theme": 2,
     "minimumSubTier": 0,
     "patreonOnly": false,
     "image": [
       {
-        "url": "https://r2cdn.destiny.gg/emotes/6905e74d3f414.gif",
-        "name": "6905e74d3f414.gif",
+        "url": "https://r2cdn.destiny.gg/emotes/6b13a57b2302d.gif",
+        "name": "6b13a57b2302d.gif",
         "mime": "image/gif",
         "height": 28,
         "width": 28
