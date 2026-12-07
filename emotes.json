@@ -2801,17 +2801,17 @@
   },
   {
     "prefix": "MMMM",
-    "creator": null,
+    "creator": "",
     "theme": 2,
     "minimumSubTier": 0,
     "patreonOnly": false,
     "image": [
       {
-        "url": "https://r2cdn.destiny.gg/emotes/61aa700a2140d.png",
-        "name": "61aa700a2140d.png",
+        "url": "https://r2cdn.destiny.gg/emotes/6b1604843094d.png",
+        "name": "6b1604843094d.png",
         "mime": "image/png",
         "height": 32,
-        "width": 192
+        "width": 384
       }
     ]
   },

@@ -1574,9 +1574,9 @@
     top: 7.5px;
 }
 .emote.MMMM {
-    background-image: url("61aa700a2140d.png");
+    background-image: url("6b1604843094d.png");
     height: 32px;
-    width: 192px;
+    width: 384px;
 }
 .msg-chat .emote.MMMM {
     margin-top: -32px;
@@ -6558,6 +6558,25 @@ background-position: 0px 10px;
     100% {
         background-position: -192px;
     }
+}
+
+[data-username="bing"] .emote.MMMM {
+    background-position: -192px;
+    animation: MMMM-bing-anim 10 steps(4) 300ms;
+}
+
+[data-username="bing"] .emote.MMMM:hover {
+    animation: MMMM-bing-anim-hover infinite steps(4) 300ms;
+}
+
+@keyframes MMMM-bing-anim {
+    0%   { background-position: -192px; }
+    100% { background-position: -384px; }
+}
+
+@keyframes MMMM-bing-anim-hover {
+    0%   { background-position: -192px; }
+    100% { background-position: -384px; }
 }
 
 @keyframes MMMM-anim-hover {
