@@ -641,14 +641,14 @@
   },
   {
     "prefix": "Chatting",
-    "creator": "cybervegan",
-    "theme": 1,
+    "creator": "cybervegan // eerie recolor",
+    "theme": 2,
     "minimumSubTier": 0,
     "patreonOnly": false,
     "image": [
       {
-        "url": "https://r2cdn.destiny.gg/emotes/651f54a0ac864.png",
-        "name": "651f54a0ac864.png",
+        "url": "https://r2cdn.destiny.gg/emotes/6b18824861ed5.png",
+        "name": "6b18824861ed5.png",
         "mime": "image/png",
         "height": 32,
         "width": 320
@@ -4785,14 +4785,14 @@
   },
   {
     "prefix": "VeryPog",
-    "creator": "",
-    "theme": 1,
+    "creator": "eerie",
+    "theme": 2,
     "minimumSubTier": 0,
     "patreonOnly": false,
     "image": [
       {
-        "url": "https://r2cdn.destiny.gg/emotes/6763272555899.png",
-        "name": "6763272555899.png",
+        "url": "https://r2cdn.destiny.gg/emotes/6b18818ae5d35.png",
+        "name": "6b18818ae5d35.png",
         "mime": "image/png",
         "height": 34,
         "width": 34
