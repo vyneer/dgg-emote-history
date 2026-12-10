@@ -2177,14 +2177,14 @@
   },
   {
     "prefix": "IKnowWhatYouAre",
-    "creator": "",
-    "theme": 1,
+    "creator": "eerie",
+    "theme": 2,
     "minimumSubTier": 0,
     "patreonOnly": false,
     "image": [
       {
-        "url": "https://r2cdn.destiny.gg/emotes/6a1d0e0fb7651.png",
-        "name": "6a1d0e0fb7651.png",
+        "url": "https://r2cdn.destiny.gg/emotes/6b19954b1069c.png",
+        "name": "6b19954b1069c.png",
         "mime": "image/png",
         "height": 32,
         "width": 32
