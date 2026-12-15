@@ -25,6 +25,15 @@
     margin-top: -33px;
     top: 8.25px;
 }
+.emote.AitherWave {
+    background-image: url("6b209b76f3917.webp");
+    height: 28px;
+    width: 28px;
+}
+.msg-chat .emote.AitherWave {
+    margin-top: -28px;
+    top: 7px;
+}
 .emote.ALARMA {
     background-image: url("6976cd604d448.gif");
     height: 30px;
@@ -35,13 +44,13 @@
     top: 7.5px;
 }
 .emote.AlienPls {
-    background-image: url("6a00b50686524.gif");
-    height: 28px;
-    width: 28px;
+    background-image: url("6b2008e636993.gif");
+    height: 32px;
+    width: 32px;
 }
 .msg-chat .emote.AlienPls {
-    margin-top: -28px;
-    top: 7px;
+    margin-top: -32px;
+    top: 8px;
 }
 .emote.ALO {
     background-image: url("674c09809c78e.png");

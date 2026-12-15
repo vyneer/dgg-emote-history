@@ -48,6 +48,22 @@
     ]
   },
   {
+    "prefix": "AitherWave",
+    "creator": "waizns",
+    "theme": 2,
+    "minimumSubTier": 0,
+    "patreonOnly": false,
+    "image": [
+      {
+        "url": "https://r2cdn.destiny.gg/emotes/6b209b76f3917.webp",
+        "name": "6b209b76f3917.webp",
+        "mime": "image/webp",
+        "height": 28,
+        "width": 28
+      }
+    ]
+  },
+  {
     "prefix": "ALARMA",
     "creator": "Don't like this emote? Tag @Rin_Lux for removal!",
     "theme": 1,
@@ -65,17 +81,17 @@
   },
   {
     "prefix": "AlienPls",
-    "creator": "ethantp - 7TV",
-    "theme": 1,
+    "creator": "",
+    "theme": 2,
     "minimumSubTier": 0,
     "patreonOnly": false,
     "image": [
       {
-        "url": "https://r2cdn.destiny.gg/emotes/6a00b50686524.gif",
-        "name": "6a00b50686524.gif",
-        "mime": "image/webp",
-        "height": 28,
-        "width": 28
+        "url": "https://r2cdn.destiny.gg/emotes/6b2008e636993.gif",
+        "name": "6b2008e636993.gif",
+        "mime": "image/gif",
+        "height": 32,
+        "width": 32
       }
     ]
   },
