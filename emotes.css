@@ -8,7 +8,7 @@
     top: 7.5px;
 }
 .emote.AbaW {
-    background-image: url("653c2c520b15b.png");
+    background-image: url("6b2217c4bb6eb.png");
     height: 32px;
     width: 32px;
 }
@@ -3129,6 +3129,15 @@
 .msg-chat .emote.triHarder {
     margin-top: -30px;
     top: 7.5px;
+}
+.emote.VIDEOGAMES {
+    background-image: url("6b22167ef1d34.png");
+    height: 31px;
+    width: 32px;
+}
+.msg-chat .emote.VIDEOGAMES {
+    margin-top: -31px;
+    top: 7.75px;
 }
 .emote.ACKSHUALLY {
     width: 47px;
